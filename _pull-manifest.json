@@ -1,0 +1,136 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/CHANGELOG.md",
+      "listed_size": 296,
+      "written_size": 296
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/INSTALL.md",
+      "listed_size": 340,
+      "written_size": 340
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/LICENSE.md",
+      "listed_size": 297,
+      "written_size": 297
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/QUICKSTART.md",
+      "listed_size": 234,
+      "written_size": 234
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/README.md",
+      "listed_size": 256,
+      "written_size": 256
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/SECURITY.md",
+      "listed_size": 288,
+      "written_size": 288
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/START-HERE.md",
+      "listed_size": 331,
+      "written_size": 331
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/SUPPORT.md",
+      "listed_size": 259,
+      "written_size": 259
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/install.sh",
+      "listed_size": 675,
+      "written_size": 675
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/migrations/001_initial.sql",
+      "listed_size": 1241,
+      "written_size": 1241
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/requirements.txt",
+      "listed_size": 226,
+      "written_size": 226
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/app.py",
+      "listed_size": 8201,
+      "written_size": 8201
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/base.html",
+      "listed_size": 3642,
+      "written_size": 3642
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/dashboard.html",
+      "listed_size": 1073,
+      "written_size": 1073
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/products.html",
+      "listed_size": 1636,
+      "written_size": 1636
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/src/templates/suppliers.html",
+      "listed_size": 813,
+      "written_size": 813
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/start.sh",
+      "listed_size": 647,
+      "written_size": 647
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/status.sh",
+      "listed_size": 478,
+      "written_size": 478
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/stop.sh",
+      "listed_size": 464,
+      "written_size": 464
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/tests/test_ms06_app.py",
+      "listed_size": 4415,
+      "written_size": 4415
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS06-INVENTORY-MANAGEMENT/uninstall.sh",
+      "listed_size": 366,
+      "written_size": 366
+    }
+  ],
+  "skipped": []
+}

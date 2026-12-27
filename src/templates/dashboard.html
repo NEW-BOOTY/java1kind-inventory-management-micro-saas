@@ -1,0 +1,17 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Products</div></div>
+  <div class="stat"><div class="num">{{ stats.low_stock }}</div><div class="label">Low Stock</div></div>
+  <div class="stat"><div class="num">{{ stats.suppliers }}</div><div class="label">Suppliers</div></div>
+  <div class="stat"><div class="num">{{ stats.categories }}</div><div class="label">Categories</div></div>
+  <div class="stat"><div class="num">{{ stats.movements }}</div><div class="label">Movements</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Low Stock Alert</h2>
+<table><tr><th>SKU</th><th>Name</th><th>Qty</th><th>Threshold</th></tr>
+{% for p in low_items %}<tr><td>{{ p.sku }}</td><td>{{ p.name }}</td><td>{{ p.quantity }}</td><td>{{ p.low_stock_threshold }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

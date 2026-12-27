@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Inventory Management Platform — local-first white-label micro-SaaS for products, categories, suppliers, stock movements, low-stock alerts and CSV export.">
+<title>Inventory Management Platform — JAVA1KIND™</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#0a0a0a;color:#d7d7d7;line-height:1.6}
+a{color:#e3c565}.barcode{height:26px;background:repeating-linear-gradient(90deg,#d7d7d7 0 2px,transparent 2px 5px,#c9a227 5px 9px,transparent 9px 12px,#d7d7d7 12px 13px,transparent 13px 18px);opacity:.85}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;gap:1rem;flex-wrap:wrap}
+.brand{width:140px;border:1px solid #c9a227;border-radius:6px;display:block}
+.top nav a{margin-left:1.2rem;text-decoration:none;font-weight:600}
+.hero{position:relative;border:1px solid #3a3a3a;border-left:10px solid #c9a227;border-right:10px solid #555}
+.hero img{width:100%;height:min(52vh,480px);object-fit:cover;display:block}
+.hero .plate{position:absolute;left:0;bottom:0;max-width:640px;background:rgba(5,5,5,.88);border-top:3px solid #c9a227;padding:1.4rem 1.6rem}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#a8a8a8;font-size:.72rem;margin:0}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;color:#fff;margin:.35rem 0}h1 em{color:#e3c565;font-style:normal}
+.plate p{margin:.4rem 0 0;color:#cfcfcf}
+.btn{display:inline-block;background:#c9a227;color:#000;font-weight:800;padding:.75rem 1.35rem;text-decoration:none;margin:.9rem .5rem 0 0}
+.btn.ghost{background:transparent;color:#e3c565;border:1px solid #c9a227}
+h2{color:#e3c565;font-size:1.8rem;margin:3rem 0 .4rem}.sub{color:#a8a8a8;margin:0 0 1.4rem}
+.rack{border:1px solid #3a3a3a;border-left:12px solid #2b2b2b;border-right:12px solid #2b2b2b;background:#101010}
+.shelf{display:grid;grid-template-columns:190px 1fr;gap:1.4rem;padding:1.25rem 1.4rem;border-bottom:6px solid #262626;align-items:start}
+.shelf:last-child{border-bottom:none}
+.bin{display:inline-block;background:#e3c565;color:#000;font-weight:800;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .6rem}
+.bin.red{background:#b91c1c;color:#fff}.bin.silver{background:#c0c0c0}
+.shelf h3{margin:.5rem 0 .3rem;color:#fff;font-size:1.08rem}.shelf p{margin:0;color:#bfbfbf}
+.meter{height:10px;background:#222;margin-top:.7rem;max-width:420px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#8a6d14,#e3c565)}
+.meter.low i{background:#b91c1c}
+@media(max-width:700px){.shelf{grid-template-columns:1fr}.hero .plate{position:static;max-width:none}}
+.aisles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.aisle{border:1px solid #3a3a3a;background:#111;padding:1.2rem}.aisle b{color:#e3c565;font-size:1.6rem;display:block}
+code{background:#1c1c1c;border:1px solid #333;padding:.1rem .4rem;color:#e3c565}
+pre{background:#0d0d0d;border:1px solid #333;border-left:4px solid #c9a227;padding:1rem;overflow-x:auto;color:#d7d7d7}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.tier{border:1px solid #c9a227;background:#121212;padding:1.4rem;text-align:center}
+.tier span{letter-spacing:.18em;text-transform:uppercase;color:#a8a8a8;font-size:.75rem}
+.tier b{display:block;font-size:2.2rem;color:#fff;margin:.3rem 0}.tier b i{color:#b91c1c;font-style:normal}
+.note{color:#bdbdbd}footer{border-top:1px solid #2b2b2b;margin-top:3.5rem;padding:1.6rem 0 2.4rem;color:#a8a8a8;font-size:.92rem}
+</style></head><body>
+<div class="barcode" aria-hidden="true"></div>
+<div class="wrap">
+<header class="top"><img class="brand" src="assets/brand.webp" alt="JAVA1KIND brand">
+<nav><a href="#features">Features</a><a href="#run">Run it</a><a href="#pricing">Pricing</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+
+<section class="hero"><img src="assets/hero.webp" alt="Dark warehouse aisle with black and gold-trimmed crates on steel shelving and one red tag on a near-empty shelf">
+<div class="plate"><p class="eyebrow">JAVA1KIND™ White-Label Micro-SaaS · J1K-MS-IMP-006</p>
+<h1>Inventory Management <em>Platform</em></h1>
+<p>Know what is on every shelf. Track products, categories and suppliers, record every stock movement in and out, and see low stock before it becomes a stock-out — on your own machine, under your own brand.</p>
+<a class="btn" href="mailto:Java1kind@programmer.net?subject=Inventory%20Management%20Platform%20licensing">License it</a>
+<a class="btn ghost" href="#features">See what it does</a></div></section>
+
+<h2 id="features">On the shelves</h2>
+<p class="sub">Exactly what the shipped code does — nothing simulated, nothing padded.</p>
+<div class="rack">
+<div class="shelf"><div><span class="bin">Aisle 01</span><h3>Products by SKU</h3></div>
+<p>Each product carries a unique SKU, name, quantity, unit price, category, supplier and its own low-stock threshold. Duplicate SKUs and invalid or negative numbers are rejected with a clear message, not a crash.</p></div>
+<div class="shelf"><div><span class="bin silver">Aisle 02</span><h3>Categories &amp; suppliers</h3></div>
+<p>Create categories and suppliers (name, email, phone) and link them to products, so the catalogue stays organised the way your operation actually runs.</p></div>
+<div class="shelf"><div><span class="bin">Aisle 03</span><h3>Stock movement ledger</h3></div>
+<p>Every movement in or out is recorded with quantity and reason. Negative quantities, unknown movement types and stock-outs larger than what is on hand are refused, so the ledger always matches the shelf.</p></div>
+<div class="shelf"><div><span class="bin red">Low stock</span><h3>Threshold alerts on the dashboard</h3></div>
+<div><p>The dashboard counts products, low-stock items, suppliers, categories and movements, and lists what has fallen to or below its threshold.</p>
+<div class="meter"><i style="width:82%"></i></div><div class="meter low"><i style="width:14%"></i></div></div></div>
+<div class="shelf"><div><span class="bin silver">Aisle 05</span><h3>CSV export</h3></div>
+<p>Export active inventory to CSV for spreadsheets and audits. Cells are escaped against spreadsheet formula injection, so a hostile SKU cannot become a formula.</p></div>
+<div class="shelf"><div><span class="bin">Aisle 06</span><h3>Local-first &amp; white-label</h3></div>
+<p>First-run admin setup with a real password policy, hashed passwords, CSRF-protected forms, and a brand name you set yourself. It binds to 127.0.0.1 by default and stores data in SQLite on your machine.</p></div>
+</div>
+
+<h2>Honest limits</h2>
+<p class="note">This is a single-operator, local-first release: one admin account, no barcode scanning, purchase orders, multi-warehouse support, product edit/delete screens or cloud sync. Corrections are made through stock movements, which keeps the audit trail intact. If you need those capabilities, say so when you write — do not buy it expecting them.</p>
+
+<h2 id="run">Run it — no Docker required</h2>
+<p class="note">Plain Python 3.9+ and two scripts. Docker is optional, never required.</p>
+<pre>./install.sh
+./start.sh
+# open http://127.0.0.1:5106 and complete the setup wizard</pre>
+<div class="aisles">
+<div class="aisle"><b>1</b>Install creates a private virtual environment and installs Flask, Flask-Login, Flask-SQLAlchemy and Flask-WTF.</div>
+<div class="aisle"><b>2</b>Start persists a secret key under your data directory and serves on port 5106 (override with <code>PORT</code>).</div>
+<div class="aisle"><b>3</b>Setup creates your admin account; after that, sign-in is required for every inventory screen.</div>
+</div>
+
+<h2 id="pricing">Pricing</h2>
+<p class="note">The Inventory Management Platform has no individual price. It is included in the <strong>White-Label Micro-SaaS Collection</strong>:</p>
+<div class="tiers">
+<div class="tier"><span>Intro</span><b>$32</b>Collection license</div>
+<div class="tier"><span>Pro</span><b>$64</b>Collection license</div>
+<div class="tier"><span>Commercial</span><b>$129</b>Collection license</div>
+</div>
+<p class="note">Want this platform on its own, white-labelled for your business? Contact <a href="mailto:Java1kind@programmer.net?subject=Inventory%20Management%20Platform%20standalone%20licensing">Java1kind@programmer.net</a> for standalone licensing.</p>
+
+<footer><p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a></p>
+<p>Copyright © 2026 Devin B. Royal. All Rights Reserved.</p></footer>
+</div></body></html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
